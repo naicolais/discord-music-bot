@@ -1,0 +1,19 @@
+# Entornos virtuales
+.venv/
+venv/
+
+# Archivos de entorno/secretos
+.env
+
+# Archivos compilados de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs
+*.log
+
+# Configuración de IDEs
+.vscode/
+.idea/
